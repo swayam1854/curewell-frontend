@@ -1,0 +1,38 @@
+.spec-container {
+  width: 80%;
+  margin: 40px auto;
+  text-align: center;
+}
+
+.spec-title {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.spec-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #f4f6f8;
+}
+
+.spec-table th {
+  background: #34495e;
+  color: white;
+  padding: 12px;
+}
+
+.spec-table td {
+  padding: 12px;
+}
+
+.spec-table tr {
+  border-bottom: 1px solid #ddd;
+}
+
+.spec-table button {
+  background: #3498db;
+  color: white;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 5px;
+}
